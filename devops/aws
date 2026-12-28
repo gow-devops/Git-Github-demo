@@ -3,4 +3,4 @@ File created today to learn how pull/push works from git to github.
 Thanks for joining and learning along with me.
 x=2
 y=7
-z=x+y
+z=x-y
